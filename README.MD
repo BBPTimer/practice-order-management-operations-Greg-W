@@ -1,0 +1,1 @@
+Practiced using JOINS, SubQueries, and GROUP BY statements. The most challenging part was cleaning up the INSERT statements to fit with the table schemas.
